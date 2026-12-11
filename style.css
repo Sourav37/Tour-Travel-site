@@ -239,7 +239,6 @@ i.fi {
       96% 40%, 100% 70%, 97% 92%,
       80% 97%, 50% 93%, 20% 98%, 3% 90%,
       1% 60%, 4% 30%);
-  S
 }
 
 .btn-sticky-enquire:hover {
@@ -339,7 +338,7 @@ i.fi {
    ========================================================================== */
 .hero-adventure-section {
   position: relative;
-  min-height: 98vh;
+  min-height: 90vh;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -391,7 +390,7 @@ i.fi {
 .hero-cloud {
   position: absolute;
   max-width: none;
-  opacity: 0.42;
+  opacity: 0.5;
   filter: blur(1px);
   will-change: transform;
 }
@@ -399,15 +398,15 @@ i.fi {
 .hero-cloud-1 {
   bottom: 18px;
   left: -12%;
-  width: 62vw;
+  width: 58vw;
   min-width: 520px;
-  animation: cloudDriftRight 34s ease-in-out infinite alternate;
+  animation: cloudDriftRight 35s ease-in-out infinite alternate;
 }
 
 .hero-cloud-2 {
   bottom: 42px;
   right: -14%;
-  width: 58vw;
+  width: 54vw;
   min-width: 480px;
   opacity: 0.36;
   animation: cloudDriftLeft 42s ease-in-out infinite alternate;
@@ -419,7 +418,7 @@ i.fi {
   }
 
   100% {
-    transform: translate3d(14vw, -18px, 0) scale(1.06);
+    transform: translate3d(14vw, -18px, 0) scale(1.05);
   }
 }
 
