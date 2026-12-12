@@ -2028,41 +2028,43 @@ i.fi {
    ========================================================================== */
 .sticky-whatsapp-btn {
   position: fixed;
-  bottom: 26px;
-  right: 26px;
+  bottom: 30%;
+  right: calc(70px - 200px);
   z-index: 999;
-  width: 58px;
+  width: 200px;
   height: 58px;
-  border-radius: 50%;
+  border-radius: 50px 0 0 50px;
   background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
   color: #ffffff;
   display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: 1.7rem;
+  justify-content: start;
+  font-size: 2rem;
   box-shadow: 0 10px 28px rgba(37, 211, 102, 0.42);
   animation: whatsappPulse 2.8s infinite;
+  padding-left: 18px;
 }
 
 .sticky-whatsapp-btn:hover {
-  transform: translateY(-4px) scale(1.07);
+  /* transform: translateY(-4px) scale(1.07); */
+  right: -5px;
   box-shadow: 0 14px 34px rgba(37, 211, 102, 0.55);
   color: #ffffff;
 }
 
 .whatsapp-tooltip {
   position: absolute;
-  right: 70px;
-  background: var(--color-deep-blue);
+  right: 25px;
+  background: transparent;
   color: #ffffff;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 600;
-  padding: 6px 12px;
+  padding: 0;
   border-radius: 8px;
   white-space: nowrap;
   opacity: 0;
   visibility: hidden;
-  transform: translateX(8px);
+  transform: translateX(10px);
   transition: all 0.25s ease;
   box-shadow: var(--shadow-md);
   pointer-events: none;
