@@ -372,10 +372,7 @@ i.fi {
 .hero-media-dark-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg,
-      rgba(7, 22, 44, 0.72) 0%,
-      rgba(11, 31, 58, 0.42) 45%,
-      rgba(7, 22, 44, 0.86) 100%);
+  background: linear-gradient(180deg, rgb(6 18 36 / 80%) 0%, rgba(11, 31, 58, 0.75) 45%, rgba(7, 22, 44, 1) 100%);
 }
 
 /* Atmospheric Drifting Clouds */
@@ -396,17 +393,17 @@ i.fi {
 }
 
 .hero-cloud-1 {
-  bottom: 18px;
-  left: -12%;
-  width: 58vw;
+  top: 18px;
+  left: -9%;
+  width: 50vw;
   min-width: 520px;
   animation: cloudDriftRight 35s ease-in-out infinite alternate;
 }
 
 .hero-cloud-2 {
-  bottom: 42px;
+  top: 75px;
   right: -14%;
-  width: 54vw;
+  width: 50vw;
   min-width: 480px;
   opacity: 0.36;
   animation: cloudDriftLeft 42s ease-in-out infinite alternate;
