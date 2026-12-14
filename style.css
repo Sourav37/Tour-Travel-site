@@ -62,6 +62,12 @@ html {
 body {
   font-family: var(--font-main);
   color: var(--color-text-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+  position: relative;
+}
+
+main {
   background-color: #f4f9fd;
   background-image: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(244, 249, 253, 0.65) 50%, rgba(235, 245, 255, 0) 100%),
     url('assets/bg-parallax.jpg');
@@ -69,20 +75,22 @@ body {
   background-size: cover;
   background-position: center 0px;
   background-repeat: no-repeat;
-  line-height: 1.6;
-  overflow-x: hidden;
   position: relative;
 }
 
-body::after {
+main>div,
+main>section {
+  z-index: 2;
+  position: relative;
+}
+
+main::after {
   content: '';
   width: 100%;
   height: 100%;
-  background: #ffffff66;
+  background: #ffffff4d;
   position: absolute !important;
-  z-index: -1;
   top: 0;
-  backdrop-filter: blur(1.5px);
 }
 
 img {
@@ -372,7 +380,7 @@ i.fi {
 .hero-media-dark-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgb(6 18 36 / 80%) 0%, rgba(11, 31, 58, 0.75) 45%, rgba(7, 22, 44, 1) 100%);
+  background: linear-gradient(180deg, rgb(6 18 36 / 55%) 0%, rgba(11, 31, 58, 0.7) 45%, rgba(7, 22, 44, 0.85) 100%);
 }
 
 /* Atmospheric Drifting Clouds */
@@ -621,7 +629,7 @@ i.fi {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
-  transform: translateX(-50%) translateY(4px);
+  transform: translateX(-50%) translateY(1px);
 }
 
 .dropdown-list {
@@ -1162,9 +1170,10 @@ i.fi {
 .section-subcopy {
   max-width: 580px;
   margin: 0 auto;
-  font-size: 1rem;
+  font-size: 0.9rem;
   color: var(--color-text-dark);
-  text-shadow: 1px 1px #909090;
+  text-shadow: 1px 1px #848484;
+  font-weight: 500;
 }
 
 /* Destination Filter Pills */
@@ -1502,7 +1511,7 @@ i.fi {
   color: var(--color-primary-blue);
 }
 
-.icon-arrow {
+.icon-angle {
   transition: transform 0.25s var(--ease-editorial);
 }
 
@@ -1515,7 +1524,7 @@ i.fi {
   transform: scale(1.07);
 }
 
-.pkg-card:hover .icon-arrow {
+.pkg-card:hover .icon-angle {
   transform: translateX(5px);
 }
 
@@ -1603,7 +1612,7 @@ i.fi {
   box-shadow: 0 16px 34px rgba(244, 180, 0, 0.5);
 }
 
-.btn-enquiry:hover .icon-arrow {
+.btn-enquiry:hover .icon-angle {
   transform: translateX(5px);
 }
 
@@ -1859,7 +1868,7 @@ i.fi {
   box-shadow: 0 14px 30px rgba(244, 180, 0, 0.5);
 }
 
-.btn-contact-yellow:hover .icon-arrow {
+.btn-contact-yellow:hover .icon-angle {
   transform: translateX(5px);
 }
 
@@ -2483,4 +2492,15 @@ i.fi {
     height: 52px;
     font-size: 1.5rem;
   }
+}
+
+
+.torn-mask-overlay,
+.torn-mask-overlay-top {
+  transition: filter 0.45s ease;
+}
+
+html[data-theme="dark"] .torn-mask-overlay,
+html[data-theme="dark"] .torn-mask-overlay-top {
+  filter: invert(1) hue-rotate(195deg) brightness(0.14) saturate(1.6);
 }
