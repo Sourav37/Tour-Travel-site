@@ -217,7 +217,8 @@ i.fi {
   color: rgba(255, 255, 255, 0.86);
 }
 
-.sticky-nav-links a:hover {
+.sticky-nav-links a:hover,
+.sticky-nav-links .nav-dropdown-wrapper:hover .nav-dropdown-arrow {
   color: var(--color-light-blue);
 }
 
@@ -592,7 +593,7 @@ i.fi {
 
 .nav-dropdown-wrapper:hover .nav-dropdown-arrow {
   transform: rotate(180deg);
-  color: var(--color-light-blue);
+  color: var(--color-red);
 }
 
 .stylish-dropdown-menu {
